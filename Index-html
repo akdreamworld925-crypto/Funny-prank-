@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Funny Surprise</title>
+<style>
+body {
+  background: #17122e;
+  color: white;
+  text-align: center;
+  font-family: Arial;
+  padding-top: 100px;
+}
+button {
+  background: #ffcc00;
+  padding: 18px 30px;
+  border: none;
+  border-radius: 12px;
+  font-size: 20px;
+}
+</style>
+</head>
+<body>
+<h1>🚨 SPECIAL VIDEO 🚨</h1>
+<p>Your friend sent you a surprise!</p>
+<button onclick="prank()">PLAY VIDEO ▶️</button>
+
+<script>
+function prank() {
+  document.body.innerHTML = `
+  <h1 style="margin-top:150px">😂 GOTCHA!!!</h1>
+  <h2>IT'S A PRANK BRO! 🤣</h2>
+  <p>You got fooled!</p>`;
+}
+</script>
+</body>
+</html>
